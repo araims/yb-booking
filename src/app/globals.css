@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  color-scheme: light;
+  --bg-page: #f5f3ee;       /* 落ち着いた生成り・ウォームグレー */
+  --bg-card: #ffffff;       /* カード・表の背景 */
+  --bg-muted: #ebe7df;      /* 見出し・補助背景 */
+  --text-main: #1f2925;     /* 深いチャコールグリーン */
+  --text-sub: #526059;      /* 補助テキスト */
+  --border-soft: #d6d1c7;   /* 境界線 */
+  --accent: #2c5e4f;        /* 落ち着いた深緑 */
+  --accent-hover: #21483c;
+  --danger: #9e3b33;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    color-scheme: light;
   }
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+/* 予約登録フォームや管理画面で文字が白飛びしないよう明示指定 */
+input,
+select,
+textarea {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--border-soft);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #7a857f;
+}
+
+button {
+  color: inherit;
 }
