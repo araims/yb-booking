@@ -25,7 +25,6 @@ body {
   color: var(--text-main);
 }
 
-/* 予約登録フォームや管理画面で文字が白飛びしないよう明示指定 */
 input,
 select,
 textarea {
